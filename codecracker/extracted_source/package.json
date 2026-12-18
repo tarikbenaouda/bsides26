@@ -1,0 +1,9 @@
+{
+  "name": "codecracker",
+  "version": "1.0.0",
+  "description": "A tiny three-dial vault for a reverse engineering warmup",
+  "desktopName": "CodeCracker",
+  "main": "src/main.js",
+  "author": "Shellmates",
+  "license": "UNLICENSED"
+}

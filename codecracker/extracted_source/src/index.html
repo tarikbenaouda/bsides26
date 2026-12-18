@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>CodeCracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="renderer.js" defer></script>
+</head>
+<body>
+  <main aria-label="CodeCracker vault">
+    <div class="frame">
+      <section class="inside" aria-label="Vault contents" inert>
+        <div class="slip">
+          <h1>Spare keys</h1>
+          <p class="crew-note">Rookie, the orange coupe is out back. Take the keys and meet us at Dock 4.</p>
+          <code id="flag"></code>
+          <div class="receipt-actions">
+            <button id="copy" type="button">Copy flag</button>
+            <button id="reset" type="button">Close vault</button>
+          </div>
+        </div>
+      </section>
+      <div class="door">
+        <button id="handle" type="button" aria-label="Pull the handle" title="Pull the handle (Enter)">
+          <img src="art/handle.webp" alt="" draggable="false">
+          <span aria-hidden="true">Pull</span>
+        </button>
+        <div class="lock" role="group" aria-label="Combination wheels"></div>
+      </div>
+    </div>
+    <p id="status" role="status">Set the wheels to 0–9, then pull the handle.</p>
+  </main>
+  <template id="wheel">
+    <div class="wheel">
+      <button class="up" type="button"><i></i></button>
+      <input type="text" inputmode="numeric" role="spinbutton" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" value="0" maxlength="1" autocomplete="off" spellcheck="false">
+      <button class="down" type="button"><i></i></button>
+    </div>
+  </template>
+</body>
+</html>
